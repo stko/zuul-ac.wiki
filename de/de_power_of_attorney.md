@@ -33,7 +33,7 @@ Jetzt steht der Mitarbeiter vor der Tür und will sie öffnen. Dazu scannt er mi
 + ebenso wird der Name der Tür auch in einen hash <sub>Tür</sub> gewandelt
 + und die aktuelle Uhrzeit wird in einen Zeitstempel gepackt.
 + dies wird noch um den hash <sub>Hilfsdienst</sub> ergänzt
-+ und zu guter letzt wird dies mit dem key <sub>secret</sub> digital //signiert//
++ und zu guter letzt wird dies mit dem key <sub>secret</sub> digital *signiert*
 
 
 Das fertige Datenpacket enthält also folgende Aussage

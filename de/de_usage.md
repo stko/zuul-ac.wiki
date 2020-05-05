@@ -53,7 +53,7 @@ Abschliessend bestätigt man noch einmal im dann erscheinenden Menu - und von nu
 
 ## Wie hole ich mir einen Schlüssel zurück?
 
-Ganz einfach: Sobald man mit der Tür chattet, bekommt man ein Menü angezeigt. Dort wählt man das Menu `Schlüssel- Verwaltung/Hole ausgeliehene Schlüssel zurück` und bekommt alle Kontakte angezeigt, an die man den Schlüssel verliehen hat. Dort wählt den Kontakt aus, von dem man den Schlüssel zurück holen möchte. 
+Ganz einfach: Sobald man mit der Tür chattet, bekommt man ein Menü angezeigt. Dort wählt man das Menu `Schlüssel- Verwaltung / Hole ausgeliehene Schlüssel zurück` und bekommt alle Kontakte angezeigt, an die man den Schlüssel verliehen hat. Dort wählt den Kontakt aus, von dem man den Schlüssel zurück holen möchte. 
 
 Nachdem man abschliessend bestätigt hat, wird dem Kontakt der Schlüssel wieder entzogen. Dies gilt ebenso für alle weiteren Kontakte, mit denen der Kontakt evtl. den Schlüssel selber auch noch geteilt hat.
 
@@ -62,4 +62,4 @@ Sollte der Kontakt aber von anderen Benutzern auch noch einen Schlüssel bekomme
 
 ## Wie gebe ich einen Schlüssel zurück?
 
-Man kann auch Schlüssel, die man selber bekommen hat, wieder zurück geben. Dies erfolgt über das `Schlüssel- Verwaltung/ Gebe geliehene Schlüssel zurück`- Menü. Dort werden die Schlüssel gelistet, die man selber bekommen hat. Dieses Zurückgeben jedoch ist endgültig, man kann sich dann den Schlüssel selber nicht nochmal wieder holen, sondern muß halt einen anderen Benutzer bitten, ob er ihn nochmal teilen könnte.
+Man kann auch Schlüssel, die man selber bekommen hat, wieder zurück geben. Dies erfolgt über das `Schlüssel- Verwaltung / Gebe geliehene Schlüssel zurück`- Menü. Dort werden die Schlüssel gelistet, die man selber bekommen hat. Dieses Zurückgeben jedoch ist endgültig, man kann sich dann den Schlüssel selber nicht nochmal wieder holen, sondern muß halt einen anderen Benutzer bitten, ob er ihn nochmal teilen könnte.
