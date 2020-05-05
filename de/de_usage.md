@@ -20,13 +20,13 @@ Und das ist das, was der Benutzer bekommt, nämlich die Berechtigung, eine Tür 
 
 Eine Tür wird in Telegram dargestellt wie ein ganz normaler anderer User, so wie hier mit "Köhlers Tür" zu sehen
 
-![tiny arrow](zuul_screenshot.png)
+![](../asserts/zuul_screenshot.png)
 
 Sobald man mit diesem Pseudo- User einen Chat anfängt (und die Tür aufmachen darf), bekommt man sofort einen QR-Zugangs- Code. Den hält man vor die Tür-Kamera und die Tür geht auf.
 
 Noch einfacher geht's, wenn  die **Tür- Kennung als QRCode** an der Tür klebt, so wie hier der Code für die Demo- Tür:
 
-![tiny arrow](qr-code.png)
+![](../asserts/qr-code.png)
 
 Diesen Code scannt man mit seinem Handy und bekommt unmittelbar den für den Augenblick gültigen QRCode, um die Tür zu öffnen. So muß man nicht erst in seiner Kontaktliste die richtige Tür raussuchen.
 
@@ -37,15 +37,15 @@ Um der Tür mitzuteilen, welcher andere Telegram- Kontakt auch noch rein darf, "
 
 Man klickt erst auf den gewünschten Kontakt in seiner Kontaktliste,  und dann oben in der Titelzeile auf den Namen des Kontakts
 
-![tiny arrow](new_contact.png)
+![](../asserts/new_contact.png)
 
 Dann wählt man "Kontakt teilen"
 
-![tiny arrow](new_contact_share.png)
+![](../asserts/new_contact_share.png)
 
 und wählt die Tür als Empfänger aus
 
-![tiny arrow](new_contact_select_door.png) 
+![](../asserts/new_contact_select_door.png) 
 
 
 Abschliessend bestätigt man noch einmal im dann erscheinenden Menu - und von nun an darf der neue Kontakt genauso die Tür benutzen wie man selber.

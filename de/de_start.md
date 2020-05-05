@@ -39,16 +39,16 @@ Aber wie sieht das nun in der Praxis aus?
 
 Jede Tür wird durch einen Kontakt im Telegram Messenger dargestellt, wie hier der Kontakt ''Köhlers Tür''
 
-![a](zuul_screenshot.png)
+![](../asserts/zuul_screenshot.png)
 
 Sobald man diesem "Pseudo" Kontakt etwas schreibt, antwortet Zuul mit einem Menü, durch das man sich dann zu allen gewünschten Funktionen durchklickern kann. Sowiel Menü- Ebenen sinds aber gar nicht (Hier mein (englisches) Arbeitsblatt). Zuul selber ist "multi-"sprachig geschrieben und kann jede Sprache, wenn die passende Sprachdatei vorhanden ist.
 
-![a](zuul_menus.png)
+![](../asserts/zuul_menus.png)
 
 ### Woher weiß man, das eine Tür über Zuul zu erreichen ist?
 Zum einen kann derjenige, der einen Schlüssel zuteilt, dann am besten auch gleich den Kontakt der Tür in Telegram selber weiterleiten. Man kann aber auch diese Information direkt als QRCode an die Tür hängen, so wie der Code für meine Demo- Tür:
 
-![a](qr-code.png)
+![](../asserts/qr-code.png)
 
 Der Besucher kann den Code mit seinem Handy scannen und bekommt, das Vorhandensein von Telegram und einen geliehenen Schlüssel vorausgesetzt, gleich seinen für den Augenblick gültigen QRCode, um die Tür zu öffnen.
 
