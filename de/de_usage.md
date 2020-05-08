@@ -62,4 +62,4 @@ Sollte der Kontakt aber von anderen Benutzern auch noch einen Schlüssel bekomme
 
 ## Wie gebe ich einen Schlüssel zurück?
 
-Man kann auch Schlüssel, die man selber bekommen hat, wieder zurück geben. Dies erfolgt über das `Schlüssel- Verwaltung / Gebe geliehene Schlüssel zurück`- Menü. Dort werden die Schlüssel gelistet, die man selber bekommen hat. Dieses Zurückgeben jedoch ist endgültig, man kann sich dann den Schlüssel selber nicht nochmal wieder holen, sondern muß halt einen anderen Benutzer bitten, ob er ihn nochmal teilen könnte.
+Man kann auch Schlüssel, die man selber bekommen hat, wieder zurück geben. Dies erfolgt über das `Schlüssel- Verwaltung / Gebe geliehene Schlüssel zurück`- Menü. Dort werden die Schlüssel gelistet, die man selber bekommen hat. Dieses Zurückgeben jedoch ist endgültig, man kann sich dann den Schlüssel selber nicht nochmal wieder holen, sondern muß dann einen anderen Benutzer bitten, ob er ihn nochmal teilen könnte.

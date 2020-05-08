@@ -1,7 +1,108 @@
-## Wie baue Zuul in mein Haus ein?
+# Wie baue Zuul in mein Haus ein?
 
 Jetzt wird's technisch: Zuul ist kein eigenständiges Produkt, sondern eine Art Software- Baugruppe, die man zu seiner bestehenden Smart-Home- Anlage hinzufügt.
 
 Es handelt sich um ein Python- Script, was per Websocket mit dem Smart-Home kommuniziert und so mit den gängigen Open-Source Anwendungen (OpenHab,NodeRed, FHEM, HomeAssistant, IOBroker usw.) kompatibel sein dürfte.
 
-to be continued...
+## Erzeugen unseres eigenen Tür- Telegram- Bots
+
+
+Zuerst braucht man natürlich den Telegram Messenger und einen eigenen Account. Weil man im Browser viel einfacher Texte aus dem Chat kopieren kann als auf dem Handy, empfehle ich zur weiteren Installation das [Web-Interface von Telegram](https://web.telegram.org)
+
+
+Wenn Telegram einsatzbereit ist, sucht man in den Kontakten nach ```botfather```, dem Telegram- eigenen Bot- Verwalter, und startet einen Chat mit diesem Bot.
+
+Mit dem Kommando ```/newbot``` wird die Generierung unseres eigenen Bots gestartet und man muß ein paar Fragen beantworten. 
+
+Den ```Usernamen```, den man dabei angibt, sollte man sich natürlich merken, damit man den eigenen Bot später in Telegram auch wiederfindet.
+
+
+Am Ende wird dann der sog. ```HTTP API Token``` angezeigt. Diese lange Zeichenkette ist quasi der Ausweis, mit der sich unser Zuul- Programm dann beim Telegram Service anmeldet, um als Bot agieren zu können. Darum kopiert man diese Zeichenkette aus dem Chat- Fenster und speichert sie am besten in einer separaten Textdatei.
+
+
+
+
+Mit diesem Token ausgerüstet, können wir jetzt installieren und konfigurieren.
+
+## Installation
+
+Zuul läuft entweder ganz konventionell als Sammlung von Python- Scripten, kann aber auch als Docker Image angelegt und als Container gestartet werden. 
+
+
+### Als Python - Script
+
+
+
+Hiermit kopieren wir alle Zuul- Dateien auf unsere Platte
+```
+git clone https://github.com/stko/zuul-ac.git
+```
+
+
+Wir wechseln ins neue Verzeichnis und starten Zuul
+
+```
+cd zuul-ac
+python3 zuulac.py
+```
+
+
+### Als Docker - Image
+Wenn man Zuul als Dockerimage installieren möchte, reicht der Aufruf
+
+```
+docker build https://github.com/stko/zuul-ac.git
+```
+
+Danach kann das Image gestartet gestartet werden
+
+```
+docker run zuul-ac
+```
+
+
+
+## Konfigurieren über das Web- Interface
+
+In der Ursprungs- Konfiguration kann man Zuul über seinen eingebauten Webserver auf Port http://localhost:8000/ erreichen. 
+
+Dort kann man dann, wenn man Zuul als normales Python- Script gestartet hat, die Parameter des Webservers ändern und danach das Programm nochmal neu starten, um die Webserver-Änderungen wirksam werden zu lassen.
+
+Läuft aber Zuul als Docker- Container, sollte man die Webserver- Parameter **nicht** ändern.
+
+
+Wenn man dann mit den Webserver- Einstellungen fertig und zufrieden ist, trägt man bei ```Telegram Bot Token``` den  beim Anlegen des eigenen Bots erzeugten API Token ein. Beim Speichern wird der Bot damit gestartet, man muß das Programm selber dazu nicht nochmal neu starten.
+
+
+Damit ist der Bot schonmal online und kann jetzt unter seinem ```Usernamen``` in den Telegram- Kontakten gesucht und gefunden werden.
+
+
+Er kennt aber seinen Herrn und Meister noch nicht.
+
+Wenn man nun also einen Chat mit dem Bot startet, spricht einen der Bot als "Unbekannter User (1234567890)" an. Wichtig ist dabei die Nummer in der Klammer(), denn das ist unsere **eigene** interne Telegram- ID.
+
+Man nimmt sich also seine eigene dort angezeigte ID und trägt sie in der Web- Konfiguration als Admin- Nummer ein. 
+
+Jeder User, der dort als Admin eingetragen ist, hat immer einen gültigen Schlüssel, d.h. er kann immer die Tür öffnen und seinen Schlüssel weiter verleihen.
+
+Wenn man sich selber eingetragen und gespeichert hat und nochmal irgendwas an den Bot schreibt, sollte dieser nun statt "unbekannter User" nun das normale Schlüssel-Menü anbieten.
+
+
+Damit ist die grundsätzliche Installation und Konfiguration abgeschlossen, ab jetzt kann man Zuul ganz einfach über den Telegram Messenger bedienen, Schlüssel verleihen, zurück holen usw.
+
+
+Um aber nun auch eine echte Tür öffnen zu können, braucht man noch eine Verbindung zwischen Zuul und dem eigenen Smart-Home.
+
+## Smart-Home Anbindung
+
+Zuul kommuniziert mit dem Smart-Home über Web-Sockets, oder genauer gesagt, Zuul wartet auf eingehende Verbindungen auf dem in der Konfiguration hinterlegten Port.
+
+Diese Verbindung arbeitet in beide Richtungen, d.h. Zuul beantwortet nicht nur Anfragen, sondern schickt selber auch welche. Das Smart-Home muß also auch selber über den Websocket hereinkommende Anfragen beantworten können.
+
+Genauere Informationen über den Datenaustausch finden sich in der [Backend- Beschreibung](en_backend)
+
+
+
+
+### NodeRED
+Für NodeRED findet sich im NodeRED Verzeichnis ein fertiger Flow als Beispiel

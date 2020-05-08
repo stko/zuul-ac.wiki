@@ -18,7 +18,7 @@ Damit derjenige aber weiß, dass Du jetzt auch in Telegram bist, schreibst Du ih
 
 Eine Tür ist wie ein ganz normaler Kontakt in Telegram.
 
-Damit Du eventuelle Nachrichten von der Tür empfangen kannst, empfiehlt es sich, immer einen Chat mit der Tür offen zu haben, denn die Tür kann nur Nachrichten in offene Chats schicken, aber selber keinen Chat aufmachen.
+Damit Du eventuelle Nachrichten von der Tür empfangen kannst, empfiehlt es sich, immer einen Chat mit der Tür offen zu haben, denn die Tür kann nur Nachrichten in offenen Chats schicken, aber selber keinen Chat aufmachen.
 
 So ein Chat ist offen, sobald Du mit der Tür Kontakt aufgenommen hast und er bleibt solange geöffnet, bis Du im Menü den Punkt "Chat löschen" auswählen würdest.
 
@@ -34,7 +34,7 @@ Ohne Scanner als Alternative wird Dir der Tür- Besitzer den ID- Link der Tür s
 
 https://telegram.me/koehlersDoorBot
 
-Wenn Du diesen Link dann **auf Deinem Handy!** öffnest, wird Telegram gestartet und Du bist direkt mit der Tür verbunden und sie ab jetzt auch in Deiner Kontaktliste
+Wenn Du diesen Link dann **auf Deinem Handy!** öffnest, wird Telegram gestartet und Du bist direkt mit der Tür verbunden und sie ist auch in Deiner Kontaktliste
 
 
-Wenn Du hiermit mit der Einrichtung fertig bist, kommt die normale [Benutzung](usage)
+Wenn Du hiermit mit der Einrichtung fertig bist, kommt die normale [Benutzung](de_usage)
