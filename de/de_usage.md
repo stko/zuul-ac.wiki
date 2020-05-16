@@ -4,7 +4,7 @@ Zuul ist der digitale Schlüsselbund im Handy.
 
 Etwas präsizer gesagt, benutzt man den Messenger Telegram, um von einer Tür einen Zugangscode zu bekommen, mit der man die Tür öffnen kann.
 
-Dadurch braucht man selber weiter keine besondere Software und muß auch keine Zugangs- Daten auf seinem Handy speichern.
+Dadurch braucht man selber weiter keine besondere Software und muß auch keine weiteren Daten auf seinem Handy speichern.
 
 
 ## Wie kann ich mir so einen digitalen Schlüssel vorstellen?

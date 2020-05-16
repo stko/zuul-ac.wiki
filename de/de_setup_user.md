@@ -7,6 +7,8 @@ Grundsätzlich brauchst Du nur den Messenger Telegram auf deinem Handy. Dessen I
 [[embed url=http://www.youtube.com/watch?v=YXypf54yO2s]]
 
 
+[![YouTube](https://img.youtube.com/vi/YXypf54yO2s/0.jpg)](https://www.youtube.com/watch?v=YXypf54yO2s)
+
 Damit bist Du schon innerhalb des Telegram Netzwerk erreichbar, und jeder kann jetzt schon mit Dir seine Schlüssel teilen.
 
 

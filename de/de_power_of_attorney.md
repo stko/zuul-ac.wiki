@@ -6,7 +6,7 @@ Das setzt natürlich voraus, das Du dem Dienst soweit vertraust, dass dessen Mit
 
 Damit der Hilfsdienst nun nicht doch die Tür eintritt, wäre die Festlegung, dass man an der Tür einmal den Zuul- QRCode **und** den Hinweis anbringst, dass die Tür auch vom Dienst yxz geöffnet werden kann.
 
-Der Hilfsdienst sieht diesen Hinweis, scannt dann den Türcode mit einer speziellen Web-App und öffnet  die Tür mit einem Barcode, der ihn als Mitarbeiter des Hilfsdienst ausweist.
+Der Hilfsdienst sieht diesen Hinweis, scannt dann den Türcode mit einer [speziellen Web-App](https://stko.github.io/zuul-ac/sc/servicescan.html) und öffnet  die Tür mit einem Barcode, der ihn als Mitarbeiter des Hilfsdienst ausweist.
 
 Aus der Sicht des Hilfsdienstes kann man sagen: Du brauchst nicht alle Türen zu kennen - die Tür kennt Dich...
 
@@ -45,11 +45,11 @@ Das fertige Datenpacket enthält also folgende Aussage
 
 Dieses Datenpacket wird dann in einen QRCode gewandelt und an das Handy des Mitarbeiters geschickt. Der zeigt es dann der Tür- Kamera, und der Zuul-Bot untersucht die Daten:
 * anhand des hash <sub>Hilfsdienst</sub> wird geprüft, ob ein passendes Zertifikat hinterlegt ist, was ja Grundbedingung für eine Öffnung ist
-* wenn ja, wird die //Signatur// überpüft, ob das Datenpacket wirklich von dem Hilfsdienst kommt
+* wenn ja, wird die *Signatur* überpüft, ob das Datenpacket wirklich von dem Hilfsdienst kommt
 * dann wird anhand hash <sub>Tür</sub> geprüft, ob die Vollmacht auch für diese Tür gedacht ist
 * und letztlich wird anhand des Zeitstempels geprüft, ob die Vollmacht wirklich aktuell und nicht schon alt ist.
 
 
 Wenn alle diese Bedingungen erfüllt sind, wird die Tür geöffnet.
 
-Der hash <sub>Mitarbeiter</sub> wird nicht ausgewertet, weil die Tür die Mitarbeiter des Hilfsdienstes ja nicht kennen braucht.
+Der hash <sub>Mitarbeiter</sub> wird nicht ausgewertet, weil die Tür die Mitarbeiter des Hilfsdienstes ja nicht kennen braucht. Die Tür könnte diesen Wert aber aufzeichnen, um später noch zu wissen, wer da war. Der Hash selber ist anonymisiert, es werden also keine persönlichen Daten gespeichert.

@@ -7,7 +7,7 @@ Dies ist praktisch bei allen Türen, wo viele wechselnde Leute ein- und ausgehen
 
 Mehr Einzelheiten finden sich in den [Details](de_about)
 
-![](asserts/zuul_screenshot.png)
+![](asserts/de_zuul_screenshot.png)
 
 ## Ich möchte einfach nur Türen öffnen. Was muß ich tun?
 
@@ -17,7 +17,7 @@ Man braucht nur den Messenger Telegram auf seinem Handy und kann dann sofort los
 
 ## Ich möchte alle Möglichkeiten nutzen. Wie geht das?
 
-Mit Zuul kann ich problemlos meine Schlüssel verleihen, wieder zurück holen oder selbst wieder zurück geben. Wie das funktioniert, findet sich in der [Bedienungs- Anleitung](de_usage)
+Mit Zuul kann man problemlos seine Schlüssel verleihen, wieder zurück holen oder selbst wieder zurück geben. Wie das funktioniert, findet sich in der [Bedienungs- Anleitung](de_usage)
 
 ---
 
