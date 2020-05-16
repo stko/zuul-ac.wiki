@@ -22,7 +22,7 @@ All das war bislang ein teurer Spaß mit dauerndem Hinterher- Gelaufe hinter den
 Mit Zuul ist das alles nur noch ein Klacks, denn
 
 * die Schlüssel sind nur noch virtuell und so in unbegrenzter Menge verfügbar, d.h. sie kosten kein Geld und können auch nicht verloren gehen.
-* Der Benutzer braucht keine spezielle App, sondern nur den [Messenger Telegram](https://telegram.org/) auf seinem Handy
+* Der Benutzer braucht keine spezielle App oder einen weiteren User- Account, sondern nur den [Messenger Telegram](https://telegram.org/) auf seinem Handy
 * man kann beliebig viele Schlüssel auf seinem Handy haben, egal von wem. Und auch wenn die ganzen Schlüssel zu völlig unterschiedlichen Institutionen gehören, die überhaupt nichts miteinander zu tun haben, sie alle funktionieren gleichermassen wie aus einem Guss
 * man kann seine empfangenen Schlüssel auch jederzeit selber weiter verleihen, also z.B.
   * bei der Geburtstagsfeier im Vereinsheim bekommt der Gastgeber einen Schlüssel und kümmert sich selber darum, dass der Lieferservice und die Gäste selber Schlüssel bekommen
@@ -38,16 +38,18 @@ Und damit hat man auch schon alle Zutaten zusammen, um Schlüssel zu verteilen u
 
 Aber wie sieht das nun in der Praxis aus?
 
-## Wie funktioniert Zuul?
+## Wie funktioniert Zuul-AC?
 
 
 Jede Tür wird durch einen Kontakt im Telegram Messenger dargestellt, wie hier der Kontakt ''Köhlers Tür''
 
-![](asserts/zuul_screenshot.png)
+![](asserts/de_zuul_screenshot.png)
 
-Sobald man diesem "Pseudo" Kontakt etwas schreibt, antwortet Zuul mit einem Menü, durch das man sich dann zu allen gewünschten Funktionen durchklickern kann. Sowiel Menü- Ebenen sinds aber gar nicht (Hier mein (englisches) Arbeitsblatt). Zuul selber ist "multi-"sprachig geschrieben und kann jede Sprache, wenn die passende Sprachdatei vorhanden ist.
-
+Sobald man diesem "Pseudo" Kontakt etwas schreibt, antwortet Zuul mit einem Menü, durch das man sich dann zu allen gewünschten Funktionen durchklickern kann. Sowiel Menü- Ebenen sinds aber gar nicht (Hier mein (englisches) Arbeitsblatt). 
 ![](asserts/zuul_menus.png)
+
+Zuul selber ist "multi-"sprachig geschrieben und kann jede Sprache, wenn die passende Sprachdatei vorhanden ist.
+
 
 ### Woher weiß man, das eine Tür über Zuul zu erreichen ist?
 Zum einen kann derjenige, der einen Schlüssel zuteilt, dann am besten auch gleich den Kontakt der Tür in Telegram selber weiterleiten. Man kann aber auch diese Information direkt als QRCode an die Tür hängen, so wie der Code für meine Demo- Tür:
@@ -67,7 +69,7 @@ Das hat er aber auch, wenn er einen normalen Schlüsselbund mopst - und in beide
 
 ## Wie baue Zuul in mein Haus ein?
 
-Jetzt wird's technisch: Zuul ist kein eigenständiges Produkt, sondern eine Art [Software- Baugruppe](install), die man zu seiner bestehenden Smart-Home- Anlage hinzufügt.
+Jetzt wird's technisch: Zuul ist kein eigenständiges Produkt, sondern eine Art [Software- Baugruppe](de_install), die man zu seiner bestehenden Smart-Home- Anlage hinzufügt.
 
 Es handelt sich um ein Python- Script, was per Websocket mit dem Smart-Home kommuniziert und so mit den gängigen Open-Source Anwendungen (OpenHab,NodeRed, FHEM, HomeAssistant, IOBroker usw.) kompatibel sein dürfte.
 

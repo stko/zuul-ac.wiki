@@ -1,6 +1,6 @@
 # Zugang für Hilfsdienste per Vollmacht 
 
-Mathematik macht's möglich: Mit Zuul kannst Du Deine Tür sogar pauschal z.B. für Hilfsdienste oder Deine Packet-Station für den Lieferdienst freigeben, **ohne** das Du dies explizit mit dem jeweiligen Dienst verhandeln oder irgendwelche Dinge vorher austauschen musst.
+Mathematik macht's möglich: Mit Zuul kannst Du Deine Tür sogar z.B. für Hilfsdienste oder Deine Packet-Station für den Lieferdienst freigeben, **ohne** das Du dies explizit mit dem jeweiligen Dienst verhandeln oder irgendwelche Dinge vorher austauschen musst.
 
 Das setzt natürlich voraus, das Du dem Dienst soweit vertraust, dass dessen Mitarbeiter auch jederzeit Deine Tür öffnen dürfen, denn da dieses Feature primär für Hilfsdienste gedacht ist, ist es auch rund um die Uhr gültig und wird nicht durch weitere Regeln eingeschränkt. Wäre ja blöd, wenn Du um 23:00 dringend mal einen Arzt brauchst, aber die Tür nur bis 22:00 freigeschaltet wäre.
 

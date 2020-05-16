@@ -1,4 +1,4 @@
-# Wie baue Zuul in mein Haus ein?
+# Wie baue ich Zuul in mein Haus ein?
 
 Jetzt wird's technisch: Zuul ist kein eigenständiges Produkt, sondern eine Art Software- Baugruppe, die man zu seiner bestehenden Smart-Home- Anlage hinzufügt.
 
@@ -51,13 +51,13 @@ python3 zuulac.py
 Wenn man Zuul als Dockerimage installieren möchte, reicht der Aufruf
 
 ```
-docker build https://github.com/stko/zuul-ac.git
+docker build -t zuulac  https://github.com/stko/zuul-ac.git
 ```
 
 Danach kann das Image gestartet gestartet werden
 
 ```
-docker run zuul-ac
+docker run  --mount source=zuul,target=/config -p 8000:8000  zuulac 
 ```
 
 
