@@ -4,8 +4,6 @@
 
 Grundsätzlich brauchst Du nur den Messenger Telegram auf deinem Handy. Dessen Installation ist hier beschrieben: 
 
-[[embed url=http://www.youtube.com/watch?v=YXypf54yO2s]]
-
 
 [![YouTube](https://img.youtube.com/vi/YXypf54yO2s/0.jpg)](https://www.youtube.com/watch?v=YXypf54yO2s)
 
