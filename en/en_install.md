@@ -57,6 +57,23 @@ Then you can start the image with
 ```
 docker run  --mount source=zuul,target=/config -p 8000:8000  zuulac 
 ```
+or for docker-compose here the entry for the docker-compose.yml:
+
+```
+services:
+  zuulac:
+    image: "zuulac"
+    ports:
+      - "8000:8000"
+    volumes:
+      - zuul:/config
+    depends_on:
+      - nodered
+    restart: always
+
+volumes:
+  zuul:
+```
 
 
 ## Configuration via web interface
