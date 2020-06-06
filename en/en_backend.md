@@ -95,13 +95,18 @@ Element | Value | Comment
 | `type` | `ac_tokenquery` | request identifier|
 | `token` | String | the OTP to check| 
 
-and receives a message back from Zuul, where the `valid` value tells if the OTP is valid  to open the door
+and receives a message back from Zuul, where the `valid` value tells if the OTP is valid  to open the door.
+
+The `msg` part contains a copy of the original `ac_tokenquery` request to allow the smart home to carry some more data with the request, e.g. a door identifier in case the home has several doors and qrcode readers
 
 ```json
 {
 "type":"tokenstate",
 "config":{
-   "valid":false
+   "valid":false,
+   "msg": {
+         "token": "DB57B1D1A0"
+      }
    }
 }
 ```
