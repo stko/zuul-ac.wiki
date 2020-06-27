@@ -76,7 +76,7 @@ volumes:
 ```
 
 
-## Configuration via web interface
+## <a name="uiconfig"></a>Configuration via web interface
 
 In the default configuration you can reach Zuul by its build-in webserver on http://localhost:8000/ 
 
