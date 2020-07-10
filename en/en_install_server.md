@@ -309,7 +309,7 @@ Wants=mosquitto.service
 User=pi
 Group=pi
 WorkingDirectory=/home/pi/zuul-ac/
-ExecStart= /usr/bin/python3 qr_to_mqtt.py /dev/ttyUSB0
+ExecStart= /usr/bin/python3 mqtt_to_serial.py /dev/ttyUSB0
 Restart=always
 [Install]
 WantedBy=default.target
