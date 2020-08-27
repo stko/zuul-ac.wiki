@@ -63,12 +63,7 @@ Then open the settings file
 
   `nano .node-red/settings.js`
 
-uncommend the fs section
-```
-// The `https` setting requires the `fs` module. Uncomment the following
-// to make it available:
-var fs = require("fs");
-```
+
 uncommend the adminAuth section
 ```
     adminAuth: {
@@ -84,8 +79,8 @@ uncommend the adminAuth section
 adapt the https and requireHttps like this:
 ```
     https: {
-        key: fs.readFileSync('/home/steffen/key.pem'),
-        cert: fs.readFileSync('/home/steffen/server.pem')
+        key: require("fs").readFileSync('/home/steffen/key.pem'),
+        cert: require("fs").readFileSync('/home/steffen/server.pem')
     },
 
     // The following property can be used to cause insecure HTTP connections to
