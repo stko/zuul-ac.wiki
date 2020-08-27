@@ -79,8 +79,8 @@ uncommend the adminAuth section
 adapt the https and requireHttps like this:
 ```
     https: {
-        key: require("fs").readFileSync('/home/steffen/key.pem'),
-        cert: require("fs").readFileSync('/home/steffen/server.pem')
+        key: require("fs").readFileSync('/home/pi/key.pem'),
+        cert: require("fs").readFileSync('/home/pi/server.pem')
     },
 
     // The following property can be used to cause insecure HTTP connections to
