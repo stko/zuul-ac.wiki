@@ -60,6 +60,18 @@ Danach kann das Image gestartet gestartet werden
 docker run  --mount source=zuul,target=/config -p 8000:8000  zuulac 
 ```
 
+Wenn der Container noch mit einem anderen Container kommunizieren soll (also eher der Normalfall), dann muß man ihn noch dem entsprechenden Netzwerk zuordnen mit dem --network parameter
+
+```
+docker run  --mount source=zuul,target=/config -p 8000:8000 --network=ct-smart-home_default  zuulac 
+```
+
+Um ihn im Hintergrund zu parken, fehlt letztlich noch der --detach (oder -d) Parameter
+
+```
+docker run  --mount source=zuul,target=/config -p 8000:8000 --detach --network=ct-smart-home_default  zuulac 
+```
+
 oder für docker-compose hier der Eintrag für die docker-compose.yml:
 
 ```
