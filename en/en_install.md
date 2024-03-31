@@ -57,6 +57,21 @@ Then you can start the image with
 ```
 docker run  --mount source=zuul,target=/config -p 8000:8000  zuulac 
 ```
+
+If the container should communicate with other containers (which is mostly the case), it has to be assigned to the related network with the  --network parameter
+
+```
+docker run  --mount source=zuul,target=/config -p 8000:8000 --network=ct-smart-home_default  zuulac 
+```
+
+To let it run in the background, the --detach (or -d) parameter is needed
+
+```
+docker run  --mount source=zuul,target=/config -p 8000:8000 --detach --network=ct-smart-home_default  zuulac 
+```
+
+
+
 or for docker-compose here the entry for the docker-compose.yml:
 
 ```
