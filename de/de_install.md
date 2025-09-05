@@ -57,19 +57,19 @@ docker build -t zuulac  https://github.com/stko/zuul-ac.git
 Danach kann das Image gestartet gestartet werden
 
 ```
-docker run  --mount source=zuul,target=/config -p 8000:8000  zuulac 
+docker run  --mount source=zuul,target=/config -p 8000:8000 --name zuulac zuulac 
 ```
 
 Wenn der Container noch mit einem anderen Container kommunizieren soll (also eher der Normalfall), dann muß man ihn noch dem entsprechenden Netzwerk zuordnen mit dem --network parameter
 
 ```
-docker run  --mount source=zuul,target=/config -p 8000:8000 --network=ct-smart-home_default  zuulac 
+docker run  --mount source=zuul,target=/config -p 8000:8000 --network=nodered_default --name zuulac  zuulac 
 ```
 
 Um ihn im Hintergrund zu parken, fehlt letztlich noch der --detach (oder -d) Parameter
 
 ```
-docker run  --mount source=zuul,target=/config -p 8000:8000 --detach --network=nodered_default  zuulac 
+docker run  --mount source=zuul,target=/config -p 8000:8000 --detach --network=nodered_default --name zuulac zuulac 
 ```
 
 oder für docker-compose hier der Eintrag für die docker-compose.yml:
