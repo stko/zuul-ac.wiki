@@ -69,7 +69,7 @@ docker run  --mount source=zuul,target=/config -p 8000:8000 --network=ct-smart-h
 Um ihn im Hintergrund zu parken, fehlt letztlich noch der --detach (oder -d) Parameter
 
 ```
-docker run  --mount source=zuul,target=/config -p 8000:8000 --detach --network=ct-smart-home_default  zuulac 
+docker run  --mount source=zuul,target=/config -p 8000:8000 --detach --network=nodered_default  zuulac 
 ```
 
 oder für docker-compose hier der Eintrag für die docker-compose.yml:
