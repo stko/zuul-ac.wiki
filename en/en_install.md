@@ -1,6 +1,8 @@
 # How to add Zuul-AC to my house?
 
-Now it becomes technical: Zuul is not a standalone product, it works as an Add-On instead, which can be added to existing Smart-Home systems.
+Now it becomes technical: Zuul can do both, it either
+* works as an Add-On  which can be added to existing Smart-Home systems
+* or as a standalone app for simple just-open-the-door operations
 
 It's a python program which communicates via websocket with the smart home application, so it should be compatible with the major open source solutions (OpenHab, NodeRed, FHEM, HomeAssistant, IOBroker etc.) 
 
@@ -72,7 +74,7 @@ docker run  --mount source=zuul,target=/config -p 8000:8000 --detach --network=c
 
 
 
-or for docker-compose here the entry for the docker-compose.yml:
+or for docker-compose here's the snipplet for the docker-compose.yml:
 
 ```
 services:
@@ -135,3 +137,21 @@ More details about the data exchange can be found in the [backend description](e
 ### NodeRED
 For NodeRed there's a complete sample flow in the NodeRed directory
 
+## Standalone Application
+In case that there's no need for a smart home integration, Zuul can run also just for its own. There is a [zuul_standalone_example.py](https://github.com/stko/zuul-ac/blob/master/zuul_standalone_example.py), which shows how to create a small program with Zuul as background service.
+
+This sample can be copied as `zuul_standalone.py` and adjusted to the individual needs of the own appication.
+
+### Installation of a raspberry pi with Ansible
+As a use case for the a.m. standalone application, there's a supporting [Ansible](www.ansible.com) playbook in the `ansible` folder, which installes a fresh raspberry with a complete zuul-ac setup.
+
+This contains a `zuul_standalone.py` which reads a QRCode from a serial QRcode reader (e.g. GM861) on the UART at GPIO 14/15.
+
+After a successful user authorisation, the GPIO 2 is set to high for three seconds (to activate a door opener).
+
+As a hardware support there's a 3d housing model in the `hardware` folder, where the qrcode-reader and a raspberry zero fits into.
+
+There's also a schematic which gives a sample hardware application to control a door opener. ATTENTION: Please notice that the design ONLY supports AC power supply, but NO DC powered door openers!
+
+
+After the installation went through, only the individual zuul_standalone.py (made out of zuul_standalone_example.py) need to be copied, if nessecary,  into the `/home/pi/installdir/zuulac` folder. Then after a restart the individual application will start, ready to use.

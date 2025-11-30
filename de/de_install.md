@@ -1,6 +1,8 @@
 # Wie baue ich Zuul in mein Haus ein?
 
-Jetzt wird's technisch: Zuul ist kein eigenständiges Produkt, sondern eine Art Software- Baugruppe, die man zu seiner bestehenden Smart-Home- Anlage hinzufügt.
+Jetzt wird's technisch: Zuul kann auf zwei Arten arbeiten:
+* als  eine Art Software- Baugruppe, die man zu seiner bestehenden Smart-Home- Anlage hinzufügt
+* oder als ein eigenständiges Produkt für einfache Tür-auf-Anwendungen
 
 Es handelt sich um ein Python- Script, was per Websocket mit dem Smart-Home kommuniziert und so mit den gängigen Open-Source Anwendungen (OpenHab,NodeRed, FHEM, HomeAssistant, IOBroker usw.) kompatibel sein dürfte.
 
@@ -134,3 +136,21 @@ Genauere Informationen über den Datenaustausch finden sich in der [Backend- Bes
 
 ### NodeRED
 Für NodeRED findet sich im NodeRED Verzeichnis ein fertiger Flow als Beispiel
+
+## Als Einzelanwendung
+Wenn eine Anbindung an ein Smart- Home nicht nötig erscheint, kann Zuul auch für sich selber laufen. Es gibt da das Skript [zuul_standalone_example.py](https://github.com/stko/zuul-ac/blob/master/zuul_standalone_example.py), was zeigt, wie man ein kleines eigenes Steuerungsprogramm mit Zuul im Hintergrund programmiert.
+
+Dieses Beispiel kann als `zuul_standalone.py' kopiert und auf die individuellen Anforderungen der eigenen Anwendung angepasst werden.
+
+### Installation eines Raspberry Pi mit Ansible
+Als ein Anwendungsbeispiel für die oben genannte Einzelanwendung gibt es ein passendes [Ansible](www.ansible.com) Playbook im `ansible` Ordner, welches einen jungfräulichen Raspberry mit einem kompletten Zuul-AC Setup versieht.
+
+Dieses Beispiel beinhaltet das Skript `zuul_standalone.py`. Dieses liest QRCodes von einem seriellen QRCode Reader (z.B. GM861) am UART an GPIO 14/15.
+
+Nach erfolgreicher User- Authentifizierung wird der Ausgang GPIO 2 für drei Sekunden auf High gesetzt (um einen Türöffner anzusteuern)
+
+Als Hardwware findet sich im `hardware` Ordner ein 3D Gehäuse Modell, wo ein Raspi Zero und der QR-Code Leser reinpassen.
+
+Ebenso findet sich dort ein Schaltbild für eine elektronische Schaltung zum Schalten eines Türöffners. ACHTUNG: Das Design der Schaltung ist NUR für Wechselspannung- Stromversorgung des Türöffners ausgelegt, NICHT für Gleichspannungs- Versorgung!
+
+Nachdem die Installation durchgelaufen ist, kopiert man nur noch, falls notwendig, sein selbst angepasstes `zuul_standalone.py` in den `/home/pi/installdir/zuulac` -Ordner. Nach einem Neustart startet auch die eigene Anwendung.
